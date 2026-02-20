@@ -227,11 +227,46 @@ notebooklm-prompt-selector/
 
 ---
 
+## 🔄 与 notebooklm-prompts 的关系
+
+### 不是升级，是替代
+
+本项目 [`notebooklm-prompt-selector`](https://github.com/Formangarden524/notebooklm-prompt-selector) 是对 [`notebooklm-prompts`](https://github.com/Formangarden524/notebooklm-prompts) 的**重新设计**，而非简单升级。
+
+| 维度 | notebooklm-prompts | notebooklm-prompt-selector |
+|------|-------------------|---------------------------|
+| **定位** | 完整模板库（参考文档） | OpenClaw Skill（交互工具） |
+| **使用方式** | 浏览、阅读、手动复制 | 交互式选择、自动输出 |
+| **模板格式** | 带变量 `{book_name}` | 轻量版，无变量，直接可用 |
+| **目标用户** | 想深入理解提示词设计的人 | 想快速获得可用提示词的人 |
+| **使用门槛** | 需要理解变量和框架 | 只需回答2个问题 |
+
+### 如何选择？
+
+**用 selector（本项目）如果你：**
+- 使用 OpenClaw，想快速获得提示词
+- 不想花时间理解框架和变量
+- 只想复制粘贴到 NotebookLM 直接用
+
+**用 prompts（原项目）如果你：**
+- 想深入理解每个提示词的设计逻辑
+- 需要修改、定制提示词模板
+- 想学习如何设计高质量的 NotebookLM 提示词
+
+### 内容关系
+
+- **prompts** 的模板是「设计文档版」——带变量、带说明、可学习可修改
+- **selector** 的模板是「生产环境版」——去变量、轻量、即开即用
+
+两者包含的 **44 个提示词内容相同**，但格式不同，互不依赖，各自独立工作。
+
+---
+
 ## 🔗 相关资源
 
 - [NotebookLM](https://notebooklm.google.com) - Google 的 AI 笔记本工具
 - [OpenClaw](https://github.com/openclaw/openclaw) - AI 助手框架
-- [原提示词库](https://github.com/Formangarden524/notebooklm-prompts) - 完整的44个提示词模板库
+- [notebooklm-prompts](https://github.com/Formangarden524/notebooklm-prompts) - 原提示词模板库（设计文档版）
 
 ---
 
